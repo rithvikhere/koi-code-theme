@@ -1,0 +1,11 @@
+{
+  "name": "koi-code-theme",
+  "owner": { "name": "rithvikhere" },
+  "plugins": [
+    {
+      "name": "koi-code",
+      "source": "./",
+      "description": "Dark neon pixel pond theme for Claude Code: code-block koi swim in while Claude works and glide away when it's done, over an always-on reef with a pinching crab."
+    }
+  ]
+}

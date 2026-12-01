@@ -1,0 +1,4 @@
+# written by Claude Code at load time
+.claude-plugin/types/
+tsconfig.json
+debug.log

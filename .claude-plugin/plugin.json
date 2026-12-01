@@ -1,0 +1,6 @@
+{
+  "name": "koi-code",
+  "version": "0.1.0",
+  "description": "Dark neon pixel water where code-block koi swim in while Claude works and swim away when it's done.",
+  "types": "./types/index.d.ts"
+}
