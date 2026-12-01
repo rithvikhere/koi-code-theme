@@ -56,7 +56,7 @@ const FISH = [
 const COLS = 20
 const ROWS = FISH.length
 const FIN = new Set(['T', 'D', 'P', 'w'])
-const BASE_CELL = 13
+const BASE_CELL = 10 // koi pixel size; the smallest koi is 20 cells long
 
 const KOI = [
   { scale: 1.7, body: '#ff7a1a', spot: '#fff1f8', fin: '#ffb36b', glow: '#ff7a1a', seed: 3, dirn: 1 },
